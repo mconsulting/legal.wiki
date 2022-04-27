@@ -1,1 +1,2 @@
-### ![Communications between Mason and McArthur/Documents recorded by Longpoint Minerals](https://user-images.githubusercontent.com/11380899/165640359-bcf6576a-42bd-47e4-9f5b-70f56bc6b573.png)
+### Theft of trade secrets
+![Communications and sales](https://user-images.githubusercontent.com/11380899/165641243-0a8d2f81-7165-4488-901d-dadf955d908f.png)
