@@ -1,6 +1,3 @@
-## Florida Bar
-
-
 ### * Unidentified [ACAP](ACAP) attorneys 
 ### * [Robert Sale](Robert-Sale)
 ### * [Rob Blue](Rob-Blue)
