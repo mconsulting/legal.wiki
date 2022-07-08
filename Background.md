@@ -1,6 +1,8 @@
 ##Background
 
-We have known each other since several years before this photo.  I was 11 years old when I started hanging around at Lynn's every  minute that I could.
+We have known each other since several years before this photo.  I was 11 years old when I started hanging around at Lynns Brad's who lived next door.
+
+[Gmail.-.Audit.Logs.case.2010-0044 (1).pdf](https://github.com/mconsulting/legal/files/9068027/Gmail.-.Audit.Logs.case.2010-0044.1.pdf)
 
 
 
