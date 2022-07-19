@@ -9,8 +9,11 @@ In what is no doubt one of the most unusual cases involving the FSU Police in re
 ### Original appearance of Stefanie Morris at 244AM is not seen after some point
  ![image](https://user-images.githubusercontent.com/11380899/179797402-3d7841d5-d4e3-4623-bf48-b8321c8fc106.png)
 
-### 650 days, five court appointed attorneys, 53 days in jail, no discernible progress
+### 1. 650 days, five court appointed attorneys, 53 days in jail, no discernible progress
 
 ![Timeline](https://user-images.githubusercontent.com/11380899/179799845-d42984bb-3c3f-4ac9-844f-f55b17e16c32.png)
 
-### [Wedding](https://github.com/mconsulting/legal/blob/4f4983ce544a91c5ddca5a75af243d43004a8ddd/files/2020-12-12_Marriage_License.pdf)  of the judge and prosecution lead investigator
+***
+
+
+### 2. [Wedding](https://github.com/mconsulting/legal/blob/4f4983ce544a91c5ddca5a75af243d43004a8ddd/files/2020-12-12_Marriage_License.pdf)  of the judge and prosecution lead investigator
