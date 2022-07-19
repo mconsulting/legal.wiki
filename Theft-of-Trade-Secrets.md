@@ -1,6 +1,4 @@
+![image](https://user-images.githubusercontent.com/11380899/179790788-ae8a6ed3-4e0f-4f92-92bd-66854196efb7.png)
 
-### Purpose
-To eliminate the possibility that Longpoint Minerals is just the front company set up by Lynn and my former employer and associates
-### Procedures
-### Observations
-### Conclusions
+
+![image](https://user-images.githubusercontent.com/11380899/179790962-186bb478-9d63-4ad8-8023-6b6f1ff6c727.png)
