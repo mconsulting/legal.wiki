@@ -1,12 +1,7 @@
-### Wiki Home
 
+## [Theft of Trade Secrets](Theft-of-Trade-Secrets)
 
-
-[Florida Bar](Florida-Bar)
-
-[Misappropriation of Trade Secrets](1-Theft-of-Trade-Secrets)
-
-[Civil rights issues](2-Civil-rights)
+## [Civil rights](Civil-rights)
 
 
 
