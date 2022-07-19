@@ -1,5 +1,0 @@
-## Angela Senich
-
-Attorney, defense
-
-
