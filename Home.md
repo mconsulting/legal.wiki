@@ -1,12 +1,31 @@
-# Latest at 7/21/2022
+# Latest at 7/22/2022
 
-This latest [video](https://fb.watch/epy8yTOxHg/) describing the mapping tool and the two datasets contained in it here, offer another visual perspective of what the program does and what was done with it.
 
-We are showing circumstantial evidence that suggests it is not by random chance that I am involved in these seemingly unrelated cases.  We will be providing more and posting it here, just to facilitate the communications by me that have thus far not made it up to the ASA's and the Court.  My attorneys, as I will show, have gone over and above -- for my opponents -- and have refused to abide by the client's wishes, among a catalog of other misconduct, that should be examined at least concurrently, or at least after I have a chance to meet with Federal Law Enforcement about this whole thing.  Judging by my 6th attorney's reaction he is not overly eager to speak with FBI in the way that I am.
+## Angela Senich files temporary injunction that deserves closer examination by the public
 
-They have been caught with the question about the bodycam audit logs, and have revised their position in a 180 degree about-face, now that it is _they _who cannot provide any evidence to indicate they are NOT guilty of felony offenses in Florida for Evidence Tampering and Official Misconduct.
+However, her falling on the sword with this nonsense is meant to divert me away from those who I have nailed just before they were desperate enough to enlist a judge four years retired.  It is absurd that she could be an attorney for four months then try to schedule a hearing the same day, July 5 to get the clock ticking for the goal of having an injunction where i cannot speak.  Shameful, as a lot of people would not see or know the outright fraud my attorney is engaging in or that my first amendment rights are going to win when i am not pushing messages directly.  What, does someone get an injunction when they leave a less than 5 star review?   Did your sales take a plunge?  
+This will be awesome because i can get discovery.
+Also, Ms. Senich works for the state of florida full time or did.  I get to see all that and that is what i do.
+
+It's been since 4/22 since I asked for the bodycam audit logs, requiring only the addition of two words to the last request.
+
+In fact it is encapsulated in this email sent around the same time to both she and the state attorney.
+
+
+
+This latest [video](https://fb.watch/epy8yTOxHg/) describing the mapping tool for investigators.
+There are two datasets:
+
+1. Regulatory filings from the [Oklahoma Corporation Commission] (https://oklahoma.gov/occ.html) captured, extracted, transformed, and loaded to multiple datastores in the Microsoft and Google Cloud by using the trade secrets owned by Lance Mason, 
+2. The mineral interest acquisitions resulting from the competitive advantage created therefrom
+
+[2022_07_22 12_16_Order_by_Judge_Francis - Copy.pptx](https://github.com/mconsulting/legal/files/9168016/2022_07_22.12_16_Order_by_Judge_Francis.-.Copy.pptx)
+
+
 
 Will be updating, and this is a work in progress.
+
+
 LM
 
 ## [Theft of Trade Secrets](Theft-of-Trade-Secrets)
