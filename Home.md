@@ -1,8 +1,9 @@
 # Latest at 7/22/2022
+**DRAFT**
 
-
-## Angela Senich files temporary injunction that deserves closer examination by the public
-  Shameful, as a lot of people would not see or know the outright fraud my attorney has engaged in. 
+## Angela Senich files [[temporary injunction]] that deserves closer examination by the public
+  Shameful, as a lot of people would not see or know the outright fraud my attorney is engaging in.
+It's Ok because I was able to see it before it got to me. 
 My first amendment rights are going to win over her desire to obstruct justice, I will predict.  
 What, does someone get an injunction when they leave less than 5 star review?  A commercial business as alleged in the complaint, is not a frightened child. 
 
