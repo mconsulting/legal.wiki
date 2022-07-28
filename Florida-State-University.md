@@ -14,5 +14,8 @@ In what is no doubt one of the most unusual cases involving the FSU Police in re
 
 ***
 
-
 ### 2. [Wedding](https://github.com/mconsulting/legal/blob/4f4983ce544a91c5ddca5a75af243d43004a8ddd/files/2020-12-12_Marriage_License.pdf)  of the judge and prosecution lead investigator
+
+
+### General Counsel
+As of yet, has failed to produce the audit logs, or the results of any investigation into the matter.
