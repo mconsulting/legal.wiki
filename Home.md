@@ -1,9 +1,10 @@
 
 
+###  [[Mapping Tool]]                          
 
-## [[Mapping Tool]]                          
+### [Discussions](https://github.com/mconsulting/legal/Discussions)
 
-## [Discussions](Discussions)
+### [Issues](https://github.com/mconsulting/legal/issues)
 
 
 
