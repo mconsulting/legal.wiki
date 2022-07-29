@@ -1,5 +1,5 @@
 
-## Mapping tool for investigations
+## GIS Inspector
 
 
 This latest [video](https://fb.watch/epy8yTOxHg/) describing the mapping tool containing two datasets.
