@@ -1,6 +1,6 @@
 
 
-###  [[Mapping Tool]]                          
+### [[GIS-inspector]]                          
 
 ### [Discussions](https://github.com/mconsulting/legal/Discussions)
 
