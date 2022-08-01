@@ -1,6 +1,6 @@
 
 
-### [[GIS-inspector]]                          
+### [[GIS-Inspector]]                          
 
 ### [Discussions](https://github.com/mconsulting/legal/Discussions)
 
