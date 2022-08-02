@@ -5,9 +5,11 @@
 
 This latest [video](https://fb.watch/epy8yTOxHg/) describing the mapping tool containing two datasets.
 
-1. Regulatory filings from the [Oklahoma Corporation Commission](https://oklahoma.gov/occ.html) captured, extracted, transformed, and loaded to data storage in the cloud
+1. Regulatory filings from the [Oklahoma Corporation Commission](https://oklahoma.gov/occ.html) captured, extracted, transformed, and loaded to cloud storage by the program created by Lance Mason
  
-2. The mineral interest acquisitions resulting from the competitive advantage created therefrom
+2. The mineral interest acquisitions occurring thereafter
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vcfO1-WwylI?start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[Demonstration of mapping tool](https://user-images.githubusercontent.com/11380899/182394995-fa1f7832-b638-4e77-ad65-18ebc2388a19.mp4)
+
 
