@@ -1,5 +1,6 @@
 ## Florida State University, 2nd Judicial Circuit
 
+
 In what is no doubt one of the most unusual cases involving the FSU Police in recent memory, a bizarre set of events beginning with the seizure of my vehicle, and continuing through six attorneys, 53 days in jail, being extradited on an in state warrant--all for the crime of allegedly trespassing at my alma mater.
 
 [2022-07-13 Phone call to general counsel](https://user-images.githubusercontent.com/11380899/179679099-8b31746f-11fa-4525-9bb1-8be18240af3c.mp4)
