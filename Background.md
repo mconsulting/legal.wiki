@@ -16,3 +16,7 @@
 
 ## Program development
 <img width="2154" alt="44915-Timeline" src="https://user-images.githubusercontent.com/11380899/216842618-900eaa6b-81a8-4c96-948d-1492f44f73da.png">
+
+
+## Critical phase
+![TimelineTheft](https://user-images.githubusercontent.com/11380899/216843005-689e2dcb-2c34-4c16-83d6-522edc1a7c97.png)
