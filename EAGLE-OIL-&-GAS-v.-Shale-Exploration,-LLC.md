@@ -1,0 +1,17 @@
+# EAGLE OIL & GAS v. Shale Exploration, LLC
+
+[Theft of trade secrets](https://scholar.google.com/scholar_case?case=5458396760970938713&hl=en&as_sdt=6,44#p270 )
+
+B. Existence of a trade secret
+First, Eagle contends that Shale's identification and compilation of mineral interest owners within the prospect is derived from publicly available information and thus is not secret. Business compilations, however, can be trade secrets when the work done is not generally known or available. See [Computer Assocs. Int'l v. Altai, Inc., 918 S.W.2d 453, 455 ](https://scholar.google.com/scholar_case?case=644765208014293568&hl=en&as_sdt=6,44&as_vis=1)[270](https://scholar.google.com/scholar_case?case=5458396760970938713&hl=en&as_sdt=6&as_vis=1&oi=scholarr#p270)[*270](https://scholar.google.com/scholar_case?case=5458396760970938713&hl=en&as_sdt=6&as_vis=1&oi=scholarr#p270)[ (Tex. 1996)](https://scholar.google.com/scholar_case?case=644765208014293568&hl=en&as_sdt=6,44&as_vis=1); [T-N-T Motorsports v. Hennessey Motorsports, 965 S.W.2d 18, 22 (Tex. App. — Houston [1st Dist.] 1998, pet. dism'd)](https://scholar.google.com/scholar_case?case=6643920652109134372&hl=en&as_sdt=6,44&as_vis=1). Eagle ignores the testimony that information about ownership of mineral interests in Daniels County was obscure and not easily obtained. A compilation of business information that provides a competitive advantage over those who lack the compilation may constitute a trade secret. [Computer Assocs., 918 S.W.2d at 455](https://scholar.google.com/scholar_case?case=644765208014293568&hl=en&as_sdt=6,44&as_vis=1); [INEOS Grp. v. Chevron Phillips Chem. Co., 312 S.W.3d 843, 848 (Tex. App. — Houston [1st Dist.] 2009, no pet.)](https://scholar.google.com/scholar_case?case=831321874546712383&hl=en&as_sdt=6,44&as_vis=1). If the available information is practically obscure, expensive to gather, and requires special knowledge to compile and use for analysis, then the fact that it is derived from public records does not foreclose trade secret status; rather, it is a factor to consider. [T-N-T Motorsports, 965 S.W.2d at 22-23](https://scholar.google.com/scholar_case?case=6643920652109134372&hl=en&as_sdt=6,44&as_vis=1); see also [Bishop v. Miller, 412 S.W.3d 758, 769, 771 (Tex. App. — Houston [14th Dist.] 2013, no pet.)](https://scholar.google.com/scholar_case?case=10696588202084978990&hl=en&as_sdt=6,44&as_vis=1) (noting that compilations of readily available information can amount to more than sum of their constituent parts and in combination constitute trade secret).
+
+In deciding whether Shale's compilation of mineral interest owners qualified as a trade secret, the trial court instructed the jury to consider:
+
+(1) the extent to which the information was known outside the business;
+(2) the extent to which the information was known by those in the business;
+(3) the measures that were taken to safeguard the information's secrecy;
+(4) the availability of the information to the business and competitors;
+(5) the amount of effort or money spent developing the information; and
+(6) the degree of difficulty that properly acquiring or duplicating it entails.
+See [In re Bass, 113 S.W.3d 735, 739-40 (Tex. 2003)](https://scholar.google.com/scholar_case?case=2923595277645046753&hl=en&as_sdt=6,44&as_vis=1); [INEOS Grp., 312 S.W.3d at 848-49](https://scholar.google.com/scholar_case?case=831321874546712383&hl=en&as_sdt=6,44&as_vis=1).
+
