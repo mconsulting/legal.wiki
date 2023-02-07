@@ -20,3 +20,8 @@
 
 ## Critical phase
 ![TimelineTheft](https://user-images.githubusercontent.com/11380899/216843005-689e2dcb-2c34-4c16-83d6-522edc1a7c97.png)
+
+[Enervest and Fourpoint Energy](https://okcountyrecords.com/results/omni=enervest/recorded_date=asc:site_id=asc:instrument_link=asc/page-42)
+
+![Fourpoint2Enervest](https://user-images.githubusercontent.com/11380899/217125491-4950b6c1-6b32-4373-8780-27f0c32fc27b.jpg)
+
