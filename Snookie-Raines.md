@@ -1,2 +1,2 @@
-![2018-07-18_Email_From_Grandmother](https://user-images.githubusercontent.com/11380899/216843395-76880623-cd19-4f6c-acf9-742b64eebdf3.png)
+![2018-07-18_Email_From_Grandmother](https://github.com/mconsulting/legal/blob/main/files/2018-07-18%20Grandmother%20email.png)
 
