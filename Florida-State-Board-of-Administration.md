@@ -1,3 +1,5 @@
+[2018](https://github.com/mconsulting/legal/blob/21ecd6e8b9859d516d828034d8eb0de12ddcf446/files/2017-09-30%20Q3%202017%20Combined%20Performance%202.20.18.pdf)
+
 [Performance & Reports](https://www.sbafla.com/fsb/PerformanceReports.aspx)  >>  [Alternative Asset Status Performance Report](https://www.sbafla.com/fsb/PerformanceReports/AlternativeAssetStatusPerformanceReport.aspx) 
 
 2022 Alternative Asset Status & Performance Report 
