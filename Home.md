@@ -1,14 +1,14 @@
-# Home
+## Legal wiki
+
+
 
 [[George Solich]]
 
-[[Longpoint Mineral]] 
+[[Longpoint Minerals]] 
 
 [[Fourpoint Energy]]
 
 [[Boomslang Resources]]
 
 [[Tripilo Energy]]
-
-
 
