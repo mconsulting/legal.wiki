@@ -1,8 +1,12 @@
 # Home
 
-[[Longpoint Minerals and Fourpoint Energy]]
+[[George Solich]]
 
-[[Boomslang]]
+[[Longpoint Mineral]] 
+
+[[Fourpoint Energy]]
+
+[[Boomslang Resources]]
 
 [[Tripilo Energy]]
 
