@@ -1,6 +1,6 @@
 ## Lee Scott McArthur 
 
-* Sister of Lynn
+* Sister of [Lynn McArthur](https://github.com/mconsulting/legal/wiki/McArthur,-Weems-Roland-Jr.#weems-roland-mcarthur-jr-lynn)
 
 * No activity substantially before 2017
 
